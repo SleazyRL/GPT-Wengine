@@ -1,0 +1,5 @@
+newmtl Rouille
+Kd 1.0 0.1 0.03
+newmtl Motif
+Kd 1.0 1.0 1.0
+map_Kd ciel.png
