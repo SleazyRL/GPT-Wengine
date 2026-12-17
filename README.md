@@ -53,4 +53,4 @@ Vérifiez que vous utilisez tous les deux la version 4.3, quittez la session et 
 
 ---
 
-Créé par **Tommiche** avec [Three.js](https://threejs.org/), [meshoptimizer](https://github.com/zeux/meshoptimizer), [Draco](https://github.com/google/draco) et [wasm-clang](https://github.com/binji/wasm-clang).
+Créé par **Tommiche** et **Sleazy**
