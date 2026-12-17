@@ -1,0 +1,15 @@
+mtllib exemple.mtl
+v -1 -1 0
+v 0 -1 0
+v 0 1 0
+v -1 1 0
+v 1 -1 0
+v 1 1 0
+vt 0 0
+vt 1 0
+vt 1 1
+vt 0 1
+usemtl Rouille
+f 1/1 2/2 3/3 4/4
+usemtl Motif
+f 2/1 5/2 6/3 3/4
