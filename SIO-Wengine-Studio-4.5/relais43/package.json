@@ -1,0 +1,1 @@
+{"name":"sio-equipe","version":"4.3.0","private":true,"description":"Relais facultatif pour SIO-Wengine","engines":{"node":">=18"},"scripts":{"start":"node server.cjs"},"dependencies":{"ws":"^8.18.3"}}
