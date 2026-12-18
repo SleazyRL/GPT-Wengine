@@ -1,0 +1,1 @@
+{"name":"sio-course","version":"4.5.0","private":true,"engines":{"node":">=18"},"scripts":{"start":"node server.cjs"},"dependencies":{"ws":"^8.18.3"}}
